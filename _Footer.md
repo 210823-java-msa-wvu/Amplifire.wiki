@@ -45,3 +45,8 @@ Jorge Tinajero:
 yesteday: went over the class videos and exercises
 Today: updated his notes and work on the intelliji exercise to pull from github.
 issues: to early in the day
+
+Sammy salem:
+Yesterday: work on the exercises for intelliji, and github, and learn the commands on git bash
+Today: run the stand up for our team, take notes on current content, work on current objectives and exercises
+Issues: no issues. 
