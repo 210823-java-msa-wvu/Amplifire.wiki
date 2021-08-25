@@ -13,8 +13,8 @@ Issues: can't connect to reventure proconnect
 
 James Scarnati:
 Yesterday: cloned the demos and notes into local repository
-Today:try to figure out the current task 
-Issues: cannot connect to reventure pro
+Today: try to find out a solution to the current task 
+Issues: cannot connect to revature connect
 
 Jason M
 Yesterday: cloned the notes from repository to local machine fimilarized with git
