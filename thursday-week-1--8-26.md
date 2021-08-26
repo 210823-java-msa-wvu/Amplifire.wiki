@@ -4,10 +4,10 @@ Yesterday: did the hackerrank activity
 Today: study and learn the curriculam
 issues: no issues 
 
-James scarnati:
-Yesterday: hacker rank activity and look through to do app iteration 1 to learn more about it
-today: Learning html and Sql
-issues: no issues
+James Scarnati:
+Yesterday: completed the hacker rank activity and look through to-do app iteration 1 to learn more about it
+Today: Learning HTML and SQL
+Issues: no issues
 
 Jorge tinajero:
 Yesterday: hacker rank and downloading to do list iterations 1
