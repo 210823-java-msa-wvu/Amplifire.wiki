@@ -84,4 +84,6 @@ Today: review the material from today
 issues: no issues roadblocks. 
 
 Sammy Salem:
-Yesterday: 
+Yesterday: went though the java portion of the demos to get a better understanding and review which material I need to study.
+today: make note cards of all the material on the curriculum I need to study to review. 
+Issues: no issues or roadblocks
