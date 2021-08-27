@@ -41,4 +41,47 @@ Jason m: yesterday: reviewed the java basics notes and demos. learned some termi
 Yungdrung gurung: yesterday: went over the material today: review the sql and html material issues: no issues
 
 Sammy Salem: Yesterday: reviewed the notes and practiced the demo on my own using my own variables. today: plan on following along the material and practicing again. issues. no issues
-## Friday Standup
+## Friday Standup 8/27
+
+Alex Easly: 
+yesterday: Learned sql and html from the lecture
+Today: look over the demos more to have a better understanding
+Issues: no issues or roadblocks
+
+James Scarnati:
+Yesterday: learned the basics to html and SQL practiced SQL on his own
+Today: learn more technical definitions and refine the knowledge from this week
+issues: no issues
+
+Jason m:
+Yesterday: learned the basics of SQL and html, also learned how to establish a connection with a database through java
+Today: more note taking and reviewing, build a basic html file to practice
+issues: no issues or roadblocks
+
+Jonathan Gomes:
+Yesterday: making flash cards for the key words and definitions from the content this week.
+Today: make more flashcards and study the material more.
+issues: no issues or roadblocks.
+
+Chongo mumba:
+yesterday: went the material a second time and study the material from sql and html
+today: review the work today, and go over html tags
+issues: no issues or roadblocks
+
+Yungrung gurung:
+Yesterday: went over the html tags and codings
+today: review the material we'll go over and practice on java
+issues: no issues or roadblocks
+
+Jorge Tinajero:
+yesterday: did a few activities on hacker rank for practice.
+Today: planning to do more activities on hacker rand for html and java and practice sql
+issues: no issues or roadblocks 
+
+Sam mukingi:
+Yesterday: went over the material html and sql, and take notes
+Today: review the material from today
+issues: no issues roadblocks. 
+
+Sammy Salem:
+Yesterday: 
