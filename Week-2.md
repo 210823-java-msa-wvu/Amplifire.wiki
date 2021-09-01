@@ -20,7 +20,7 @@ Yungdrung Galung: Went through the notes through Friday's. Prepare for the QC. R
 
 Jason Melick: Finished setting up all software packages. Reviewed HTML, Java, and SQL. Today - make note cards. No roadblocks
 
-### Wednesday 9/1/21
+### Tuesday 8/31/21
 
 James Scarnati: Yesterday - studied for one on ones and acronyms. Today - doing the one on one and studying. No roadblocks.
 
@@ -40,7 +40,7 @@ Yungdrung Galung: Yesterday - went through notes to prepare for one on one and Q
 
 Jason Melick: Yesterday - went through hackerrank SQL, watched a youtube tutorial on JavaScript, and reviewed notes. Today - more hackerrank and review. Look through Revature curriculum to stay current. No roadblocks.
 
-### Tuesday 8/31/21
+### Wednesday 9/1/21
 
 James Scarnati: Yesterday - Worked on evaluation service file, took quiz, one-on-one and mock QC. Today - keep working on first assignment and hackerrank. No roadblocks.
 
