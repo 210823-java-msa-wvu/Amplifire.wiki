@@ -20,7 +20,7 @@ Yungdrung Galung: Went through the notes through Friday's. Prepare for the QC. R
 
 Jason Melick: Finished setting up all software packages. Reviewed HTML, Java, and SQL. Today - make note cards. No roadblocks
 
-### Monday 8/30/21
+### Wednesday 9/1/21
 
 James Scarnati: Yesterday - studied for one on ones and acronyms. Today - doing the one on one and studying. No roadblocks.
 
@@ -39,3 +39,23 @@ Jorge Tinajero: Yesterday - studied in group. Tried to do programming activities
 Yungdrung Galung: Yesterday - went through notes to prepare for one on one and QC. Went through SQL activities in hackerrank. Today - go through the notes and coding practice for Java and SQL. No roadblocks. 
 
 Jason Melick: Yesterday - went through hackerrank SQL, watched a youtube tutorial on JavaScript, and reviewed notes. Today - more hackerrank and review. Look through Revature curriculum to stay current. No roadblocks.
+
+### Tuesday 8/31/21
+
+James Scarnati: Yesterday - Worked on evaluation service file, took quiz, one-on-one and mock QC. Today - keep working on first assignment and hackerrank. No roadblocks.
+
+Johnathan Alvarado-Gomez: Yesterday - worked on SQL hackerrank and quiz. Today - some more hackerrank challenges & review last week's curriculum. No roadblocks.
+
+Chongo Mumba: Yesterday - reviewed yesterday's notes and started first assignment. Today - hackerrank and study what we cover today. No roadblocks.
+
+Alex Easley: Yesterday - worked on java assignment and hackerrank. Today - work on java assignment and hackerrank. No roadblocks.
+
+Sam Mukungi: Yesterday - reviewed yesterday's material, and went through previous notes. Today - review notes. No roadblocks.
+
+Sam Salem: Yesterday - did hackerrank challenges, and practiced with collections. Today - hackerrank challenge and review. Roadblock - might need help setting up first java assignment. 
+
+Jorge Tinajero: Yesterday - went over hackerrank for SQL/java and took quiz, completed through question 4 of first assignment.  Today - try to get through question 10 on the assignment, hackerrank and review notes. Any roadblocks. 
+
+Yungdrung Galung: Yesterday - went through hackerrank challenge and quiz. Went through SQL activities in hackerrank. Today - go through the assignment, and review. No roadblocks. 
+
+Jason Melick: Yesterday - went through hackerrank SQL, took assessment, finished through and reviewed notes. Today - try to get through question 8 on assignment current hackerrank view youtubes on collections/maps. No roadblocks.
