@@ -59,3 +59,24 @@ Jorge Tinajero: Yesterday - went over hackerrank for SQL/java and took quiz, com
 Yungdrung Galung: Yesterday - went through hackerrank challenge and quiz. Went through SQL activities in hackerrank. Today - go through the assignment, and review. No roadblocks. 
 
 Jason Melick: Yesterday - went through hackerrank SQL, took assessment, finished through and reviewed notes. Today - try to get through question 8 on assignment current hackerrank view youtubes on collections/maps. No roadblocks.
+
+### Thursday 9/2/21
+
+James Scarnati: Yesterday - Worked on java assignment, hackerrank(java) and learned about Project 0. Today - learn about AWS and how to set up account. Learn about SQL and HTML No roadblocks.
+
+Johnathan Alvarado-Gomez: Yesterday - Passed some of the assignment problems. Today - Trying to get through problem 4 or 5. No roadblocks.
+
+Chongo Mumba: Yesterday - Reviewd notes, and prepared for Project 0, reviewed similar assignment from college and did hackerrank exercises. Today - Go over today's material, start assignment 1. No roadblocks.
+
+Alex Easley: Yesterday - Learned about project 0, did some of the assignment. Today - Make an account with AWS, and do more of the homework assignment. No roadblocks.
+
+Sam Mukungi: Yesterday - Reviewed notes to prepare for mock QC, started assignment, read Project 0 notes. Today - Work on assignment, and review today's material, review notes. No roadblocks.
+
+Sam Salem: Yesterday - Went over course material, and thought about Project 0. Today - Start working on assignment and Project 0. No roadblocks. 
+
+Jorge Tinajero: Yesterday - Worked more of the assignment problems, reviewed notes, and thought about Project 0.  Today - Start Project 0, do some hackerrank problems. Any roadblocks. 
+
+Yungdrung Galung: Yesterday - Went through hackerrank activities and assignment. Today - Work on the assignment and start Project 0. No roadblocks. 
+
+Jason Melick: Yesterday - Got through problem 8 on the assignment. Today - Review notes, look over Project 0. No roadblocks.
+
