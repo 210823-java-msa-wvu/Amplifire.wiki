@@ -1,92 +1,92 @@
 # Monday - 
 
-### James Scarnati
+James Scarnati
 * Yesterday - Worked on p0 and studied
 * Today - Take quiz, work on p0 and learn about java
 * Roadblocks - Getting features working in p0
 
-###  Chongo Mumba
+Chongo Mumba
 * Yesterday - Working on p0, work on evaluation service assignment
 * Today - Work on p0
 * Roadblocks - Get features working on p0
 
-### Yungdrung Gurung
+Yungdrung Gurung
 * Yesterday - Work on p0, Review through notes
 * Today - Work on p0
 * Roadblocks - Relation Database problem in p0
 
-### Jason Melick
+Jason Melick
 * Yesterday - Work on p0, 
 * Today - Work on p0 and do week 2 quiz
 * Roadblocks - Returning username null from database.
 
-### Sam Mukingi
+Sam Mukingi
 * Yesterday - Worked on p0, work on Hackerrank problems
 * Today - Work on p0, Do week 2 quiz
 * Roadblocks - Trying to understand concepts
 
-### Jorge Tinajero
+Jorge Tinajero
 * Yesterday - Worked on p0, worked on SQL
 * Today - Complete more p0 objectives
 * Roadblocks - How to start p0 and what to put in database
 
-### Sammy Salem
+Sammy Salem
 * Yesterday - Work on p0 and SQL assignment
 * Today - Work on p0 and week 3 quiz
 * Roadblocks - No roadblocks
 
-### Jonathan Alvarado-Gomez
+Jonathan Alvarado-Gomez
 * Yesterday - Work on Evaluation Service assignment
 * Today - Work on p0
 * Roadblocks - No roadblocks 
 
-### Alex Easley
+Alex Easley
 * Yesterday - Study and look over p0
 * Today - Do assessment and work on p0
 * Roadblocks - No roadblocks
 
 # Tuesday
-### James Scarnati
-* Yesterday - Worked on p0 and studied
-* Today - Take quiz, work on p0 and learn about java
-* Roadblocks - Getting features working in p0
+James Scarnati
+* Yesterday -
+* Today -
+* Roadblocks -
 
-###  Chongo Mumba
-* Yesterday - Working on p0, work on evaluation service assignment
-* Today - Work on p0
-* Roadblocks - Get features working on p0
+Chongo Mumba
+* Yesterday -
+* Today - 
+* Roadblocks -
 
-### Yungdrung Gurung
-* Yesterday - Work on p0, Review through notes
-* Today - Work on p0
-* Roadblocks - Relation Database problem in p0
+Yungdrung Gurung
+* Yesterday - 
+* Today - 
+* Roadblocks - 
 
-### Jason Melick
-* Yesterday - Work on p0, 
-* Today - Work on p0 and do week 2 quiz
-* Roadblocks - Returning username null from database.
+Jason Melick
+* Yesterday -
+* Today - 
+* Roadblocks -
 
-### Sam Mukingi
-* Yesterday - Worked on p0, work on Hackerrank problems
-* Today - Work on p0, Do week 2 quiz
-* Roadblocks - Trying to understand concepts
+Sam Mukingi
+* Yesterday -
+* Today -
+* Roadblocks - 
 
-### Jorge Tinajero
-* Yesterday - Worked on p0, worked on SQL
-* Today - Complete more p0 objectives
-* Roadblocks - How to start p0 and what to put in database
+Jorge Tinajero
+* Yesterday -
+* Today - 
+* Roadblocks -
 
-### Sammy Salem
-* Yesterday - Work on p0 and SQL assignment
-* Today - Work on p0 and week 3 quiz
-* Roadblocks - No roadblocks
+Sammy Salem
+* Yesterday -
+* Today - 
+* Roadblocks - 
 
-### Jonathan Alvarado-Gomez
-* Yesterday - Work on Evaluation Service assignment
-* Today - Work on p0
-* Roadblocks - No roadblocks 
+Jonathan Alvarado-Gomez
+* Yesterday -
+* Today - 
+* Roadblocks -
 
-### Alex Easley
-* Yesterday - Study and look over p0
-* Today - Do assessment and work on p0
-* Roadblocks - No roadblocks
+Alex Easley
+* Yesterday - 
+* Today - 
+* Roadblocks -
