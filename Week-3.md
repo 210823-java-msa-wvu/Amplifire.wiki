@@ -46,47 +46,48 @@ Alex Easley
 * Roadblocks - No roadblocks
 
 # Tuesday 
+
 James Scarnati
-* Yesterday -
-* Today -
-* Roadblocks -
+* Yesterday - Worked on p0 and learned about Strings in Java
+* Today - Work on p0 and show progress
+* Roadblocks - No roadblocks
 
 Chongo Mumba
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Work on p0 working to fix problem with dbeaver
+* Today - Work on p0 and what we are doing today
+* Roadblocks - Dbeaver problem
 
 Yungdrung Gurung
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Work on p0
+* Today - Work on p0
+* Roadblocks - No roadblocks
 
 Jason Melick
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Work on p0
+* Today - Work on p0
+* Roadblocks - Lack of time
 
 Sam Mukingi
-* Yesterday -
-* Today -
-* Roadblocks - 
+* Yesterday - Read and studied, work on p0, 
+* Today - Work on p0
+* Roadblocks - Trouble with Dbeaver
 
 Jorge Tinajero
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Work on p0 to connect on DB
+* Today - Work on p0 and get feedback from Dan, do SQL assignments
+* Roadblocks - Not understanding some things in p0 Java structure
 
 Sammy Salem
-* Yesterday -
-* Today - 
-* Roadblocks - 
+* Yesterday - Work on p0 and learn Strings
+* Today - Work on p0 and exercise for the day
+* Roadblocks - None
 
 Jonathan Alvarado-Gomez
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Created tables in dbeaver and worked on p0
+* Today - Work on p0 and review last weeks content
+* Roadblocks - Intellij freezing 
 
 Alex Easley
-* Yesterday - 
-* Today - 
-* Roadblocks -
+* Yesterday - Work on p0 and creating tables in dbeaver
+* Today - Work on p0 
+* Roadblocks - None
