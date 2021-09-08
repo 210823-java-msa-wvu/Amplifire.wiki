@@ -1,4 +1,4 @@
-# Monday - 
+# Monday  
 
 James Scarnati
 * Yesterday - Worked on p0 and studied
@@ -45,7 +45,7 @@ Alex Easley
 * Today - Do assessment and work on p0
 * Roadblocks - No roadblocks
 
-# Tuesday
+# Tuesday 
 James Scarnati
 * Yesterday -
 * Today -
