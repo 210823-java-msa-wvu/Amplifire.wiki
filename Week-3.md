@@ -135,6 +135,6 @@ Jonathan Alvarado-Gomez
 * Roadblocks - Time constraint
 
 Alex Easley
-* Yesterday - Work on p0
-* Today - Work on p0
+* Yesterday - Work on p0 
+* Today - Work on p0 and Hackerrank
 * Roadblocks - Time 
