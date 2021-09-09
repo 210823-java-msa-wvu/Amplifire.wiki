@@ -96,7 +96,7 @@ Alex Easley
 
 James Scarnati
 * Yesterday - Work on p0 and talked to Dan about p0
-* Today - Work on hackkerank  and ideally finishing p0
+* Today - Work on hackerrank  and ideally finishing p0
 * Roadblocks - None
 
 Chongo Mumba
