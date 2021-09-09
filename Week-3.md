@@ -1,4 +1,4 @@
-# Monday  
+# Tuesday
 
 James Scarnati
 * Yesterday - Worked on p0 and studied
@@ -45,7 +45,7 @@ Alex Easley
 * Today - Do assessment and work on p0
 * Roadblocks - No roadblocks
 
-# Tuesday 
+# Wednesday 
 
 James Scarnati
 * Yesterday - Worked on p0 and learned about Strings in Java
@@ -91,3 +91,50 @@ Alex Easley
 * Yesterday - Work on p0 and creating tables in dbeaver
 * Today - Work on p0 
 * Roadblocks - None
+
+# Thursday
+
+James Scarnati
+* Yesterday - Work on p0 and talked to Dan about p0
+* Today - Work on hackkerank  and ideally finishing p0
+* Roadblocks - None
+
+Chongo Mumba
+* Yesterday - Work on p0
+* Today - Hackkerank and p0
+* Roadblocks - None
+
+Yungdrung Gurung
+* Yesterday - Work on p0
+* Today - Work on p0 and notes
+* Roadblocks - None
+
+Jason Melick
+* Yesterday - Work on p0
+* Today - Work on p0
+* Roadblocks - Time constraint
+
+Sam Mukingi
+* Yesterday - Work on p0, go over notes and terminology
+* Today - Work on p0
+* Roadblocks - None
+
+Jorge Tinajero
+* Yesterday - Work on p0 and implement feedback on p0
+* Today - Keep on p0 and complete hackerrrank 
+* Roadblocks - Time constraint
+
+Sammy Salem
+* Yesterday - Work on p0
+* Today - Work on p0
+* Roadblocks - None
+
+Jonathan Alvarado-Gomez
+* Yesterday - Work on p0
+* Today - Work on p0 and study
+* Roadblocks - Time constraint
+
+Alex Easley
+* Yesterday - Work on p0
+* Today - Work on p0
+* Roadblocks - Time 
