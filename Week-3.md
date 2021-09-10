@@ -138,3 +138,51 @@ Alex Easley
 * Yesterday - Work on p0 
 * Today - Work on p0 and Hackerrank
 * Roadblocks - Time 
+
+# Friday
+
+James Scarnati
+* Yesterday - Finished p0 and learned about threads and lambdas
+* Today - Whatever we are learning today
+* Roadblocks - None
+
+Chongo Mumba
+* Yesterday - Work on p0 and review
+* Today - Work and adjust p0
+* Roadblocks - None
+
+Yungdrung Gurung
+* Yesterday - Work on p0 and go through notes
+* Today - Work on p0 and review yesterday
+* Roadblocks - None
+
+Jason Melick
+* Yesterday - Work on p0
+* Today - Work on p0 and try to finish over weekend
+* Roadblocks - None 
+
+Sam Mukingi
+* Yesterday - Went through p0 and catch up on notes
+* Today - Work on p0 and study
+* Roadblocks - None
+
+Jorge Tinajero
+* Yesterday - Added functionality to p0
+* Today - Try to finish p0 and go over notes
+* Roadblocks - None
+
+Sammy Salem
+* Yesterday - Debugging and working on p0
+* Today - p0
+* Roadblocks - None
+
+Jonathan Alvarado-Gomez
+* Yesterday - Work on p0
+* Today - Work on p0
+* Roadblocks - Couldn't update table due to foreign key
+
+Alex Easley
+* Yesterday - Work on p0 learn about threads 
+* Today - Work on p0 and study
+* Roadblocks - None 
+
