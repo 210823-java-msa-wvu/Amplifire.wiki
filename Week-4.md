@@ -22,15 +22,15 @@ Chongo Mumba
  - No major roadblocks to report aside from user input issues in project. 
 
 Yungdrung Gurung 
- - Over the weekend he rcompleted project 0 and studied for 1 on 1 and the quiz
- - continue stdyubg and preparing for the 1 on 1 
+ - Over the weekend he completed project 0 and studied for 1 on 1 and the quiz. 
+ - Today he plans to continue studying and preparing for the 1 on 1. 
  - No roadblocks to report. 
 
 
 Jorge Tinajero
  - Over the weekend he spent his time working on project 0, and cleaning it up 
- - Plans to degbug project today, in particular with a getAll function. Also plans to continue stydying for the quiz.
- - No major roadblocks, only the minor roadblock of diplaying menus properly in the project
+ - Plans to degbugg project today, in particular with a getAll function. Also plans to continue studying for the quiz.
+ - No major roadblocks, only the minor roadblock of displaying menus properly in the project
 
 Sam Mukingi
  - Over the weekend worked on project 0.
