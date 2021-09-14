@@ -52,28 +52,28 @@ Jonathan Alvarado-Gomez
 
 # Tuesday 9/14/21
 
-Jason Melick
+Jason Melick:
  - Yesterday: Worked on polishing up details from his project. Is nearly complete at this point.
  - Today: Work on watching Java tutorials to be more literate in Java. Practicing presentation as well for tomorrow.
  - No roadblocks to report.
 
-Yungdrung Gurung
+Yungdrung Gurung:
  - Yesterday: Practiced some material, performed quiz, and also did a practice test on SQL. 
  - Today: Plans to polish up project, practice some more code.
  - No roadblocks to report.
 
 
-Alex Easley
+Alex Easley:
  - Yesterday: Added a custom exception for project 0, and also had his 1 on 1.
  - Today: Double checking that the project works for the presentations tomorrow. 
  - No roadblocks to report.
 
-Chongo Mumba
+Chongo Mumba:
  - Yesterday: finishing up project 0, and also included time to read about java in order to study. Did 1 on 1 as well.
  - Today: Plans to prepare for tomorrow's presentation for project 0s.
- - No roadblocks to report 
+ - No roadblocks to report.
 
-James Scarnati
+James Scarnati:
  - Yesterday: Did the quiz, had his 1 on 1 with Dan, as well as studied.
  - Today: Working on project 0, and anything that Dan might have us do.
  - No roadblocks to report.
@@ -88,8 +88,51 @@ Jorge Tinajero:
  - Today: Plans to finish implementing methods that are still missing in his project, to ensure that the project works properly. 
  - No roadblock so far.
 
+Jonathan Alvarado-Gomez:
+ - Yesterday: Spent most of the day finishing up project 0, and is nearly complete aside from minor bugs.
+ - Today: Plans to fully complete his project 0, as well as prepare for the presentations tomorrow. Will review the material covered today in lecture.
+ - Only a minor roadblock where a while loop will not keep iterating as desired.
 
 
+# Wednesday 9/15/21
+
+Jason Melick:
+ - Yesterday: 
+ - Today: 
+ -  No roadblocks to report. 
+
+Yungdrung Gurung:
+ - Yesterday:  
+ - Today: 
+ - No roadblocks to report. 
 
 
+Alex Easley:
+ - Yesterday: 
+ - Today:  
+ - No roadblocks to report. 
 
+Chongo Mumba:
+ - Yesterday: 
+ - Today: 
+ - No roadblocks to report. 
+
+James Scarnati:
+ - Yesterday: 
+ - Today:
+ - No roadblocks to report.
+
+Sam Salem:
+ - Yesterday: 
+ - Today: 
+ - No roadblocks to report.
+
+Jorge Tinajero:
+ - Yesterday:
+ - Today: 
+ - No roadblock so far.
+
+Jonathan Alvarado-Gomez:
+ - Yesterday: 
+ - Today: 
+ - No roadblocks so far.
