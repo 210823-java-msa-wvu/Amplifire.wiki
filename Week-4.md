@@ -29,7 +29,7 @@ Yungdrung Gurung
 
 Jorge Tinajero
  - Over the weekend he spent his time working on project 0, and cleaning it up 
- - Plans to degbugg project today, in particular with a getAll function. Also plans to continue studying for the quiz.
+ - Plans to debug project today, in particular with a getAll function. Also plans to continue studying for the quiz.
  - No major roadblocks, only the minor roadblock of displaying menus properly in the project
 
 Sam Mukingi
@@ -95,31 +95,79 @@ Jonathan Alvarado-Gomez:
 
 
 # Wednesday 9/15/21
+Presentations today on Project 0, no standup today.
+
+
+# Thursday 9/16/21
+
+Jason Melick:
+ - Yesterday: Presented project 0 and tried to get Tomcat working on his device. 
+ - Today: Learning about tomcat and about webservers and web servlets 
+ -  No roadblocks to report. 
+
+Yungdrung Gurung:
+ - Yesterday:  Tried to install Tomcat, but it is not working for now. Worked through noted as well. 
+ - Today: Continue working through the notes, of what we will go over today?
+ - Roadblock: Tomcat does not seem to be working. 
+
+
+Alex Easley:
+ - Yesterday: Presented project 0 and started working with tomcat and servlets. 
+ - Today:  Learn more about Tomcat and servlets. 
+ - No roadblocks to report. 
+
+Chongo Mumba:
+ - Yesterday: Did his project presentation and worked through his notes. 
+ - Today: Today plans to finish installing Tomcat. 
+ - No roadblocks to report. 
+
+James Scarnati:
+ - Yesterday: Presented project 0 and worked with tomcat for a bit. 
+ - Today: Plans to learn more about tomcat and servlets. 
+ - No roadblocks to report.
+
+Sam Salem:
+ - Yesterday: Presented project 0.
+ - Today: Plans to continue learning about servlets. 
+ - No roadblocks to report.
+
+Jorge Tinajero:
+ - Yesterday: Presented project 0. 
+ - Today: Work on tomcat and continue learning about servlets. 
+ - Roadblock: Tomcat does not seem to be running on his device yet. 
+
+Jonathan Alvarado-Gomez:
+ - Yesterday: Presented their project 0, as well as learned about servlets
+ - Today: Plans to review concepts about servlets as well as install smart tomcat.
+ - No roadblock to report. 
+
+
+
+# Friday9/16/21
 
 Jason Melick:
  - Yesterday: 
  - Today: 
- -  No roadblocks to report. 
+ - No roadblocks to report. 
 
 Yungdrung Gurung:
- - Yesterday:  
+ - Yesterday: 
  - Today: 
  - No roadblocks to report. 
 
 
 Alex Easley:
  - Yesterday: 
- - Today:  
- - No roadblocks to report. 
+ - Today: 
+ - No roadblocks to report.
 
 Chongo Mumba:
  - Yesterday: 
  - Today: 
- - No roadblocks to report. 
-
+ - No roadblocks to report.
 James Scarnati:
  - Yesterday: 
- - Today:
+ - Today: 
  - No roadblocks to report.
 
 Sam Salem:
@@ -128,11 +176,11 @@ Sam Salem:
  - No roadblocks to report.
 
 Jorge Tinajero:
- - Yesterday:
+ - Yesterday: 
  - Today: 
- - No roadblock so far.
+ - No roadblocks to report.
 
 Jonathan Alvarado-Gomez:
  - Yesterday: 
  - Today: 
- - No roadblocks so far.
+ - No roadblocks to report.
