@@ -143,7 +143,7 @@ Jonathan Alvarado-Gomez:
 
 
 
-# Friday 9/16/21
+# Friday 9/17/21
 
 Jason Melick:
  - Yesterday: Learned about servlets, HTTP, as well as watched videos about the material after class. Tried to get servlets to work during the 
