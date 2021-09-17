@@ -143,44 +143,46 @@ Jonathan Alvarado-Gomez:
 
 
 
-# Friday9/16/21
+# Friday 9/16/21
 
 Jason Melick:
- - Yesterday: 
- - Today: 
+ - Yesterday: Learned about servlets, HTTP, as well as watched videos about the material after class. Tried to get servlets to work during the 
+     demonstration yesterday.   
+ - Today: Plans to study and review whatever content we will be shown today in lecture.
  - No roadblocks to report. 
 
 Yungdrung Gurung:
- - Yesterday: 
- - Today: 
+ - Yesterday: Practiced servlets and went through notes about servlets in order to understand them better. 
+ - Today: Continue watching videos about the content in order to go over and review material.
  - No roadblocks to report. 
 
 
 Alex Easley:
- - Yesterday: 
- - Today: 
+ - Yesterday: Learned about servlets and implemented them in a program. 
+ - Today: Start studying and preparing for the QCs and 1 on 1 for next week. 
  - No roadblocks to report.
 
 Chongo Mumba:
- - Yesterday: 
- - Today: 
+ - Yesterday: Looked at servlets and went over their notes about the content. Practiced for the QC and 1 on 1 for next week. 
+ - Today: Go over what we learn about today and continue studying about servlets. 
  - No roadblocks to report.
+
 James Scarnati:
- - Yesterday: 
- - Today: 
+ - Yesterday: Went over servlets and learned how to make a local host server with HTML and Java.
+ - Today: Whatever we do go over today to study. 
  - No roadblocks to report.
 
 Sam Salem:
- - Yesterday: 
- - Today: 
+ - Yesterday: Reviewed previous material from the week.
+ - Today: Plans to review the material we go over today. 
  - No roadblocks to report.
 
 Jorge Tinajero:
- - Yesterday: 
- - Today: 
- - No roadblocks to report.
+ - Yesterday: Implemented the servlets after learning about them. 
+ - Today: Go over notes as a quick review 
+ - No roadblocks to report. 
 
 Jonathan Alvarado-Gomez:
- - Yesterday: 
- - Today: 
+ - Yesterday: Learned about servlets and how to implement them from their own device. 
+ - Today: Plans to review material from this week as well as begin preparing for QC and 1 on 1 next week.
  - No roadblocks to report.
