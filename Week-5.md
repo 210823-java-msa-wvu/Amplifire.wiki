@@ -1,4 +1,4 @@
-#Monday
+# Monday
 
 Jason Melick- This weekend built database and models for project one and started working on servlets and html. Today plans to do the same and reviewing Google docs to prepare for QC. RoadBlocks for the project, dont know how to catch the json using java and update the website.
 
