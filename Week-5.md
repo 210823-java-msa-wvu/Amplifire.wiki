@@ -1,3 +1,4 @@
+#Monday
 Jason Melick- This weekend built database and models for project one and started working on servlets and html. Today plans to do the same and reviewing Google docs to prepare for QC. RoadBlocks for the project, dont know how to catch the json using java and update the website.
 
 Alex Easley- Last weekend studied for one on one and for the quiz, looked over for the requirements for project 1. Today will keep studying for QC and might start project one. Roadblock free.
