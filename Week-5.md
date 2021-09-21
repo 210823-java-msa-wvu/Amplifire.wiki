@@ -39,3 +39,40 @@ Jorge Tinajero -
 * This weekend went over the notes for the quiz and QC. 
 * Today study for the one on one and look over project 1. 
 * No roadblocks.
+
+# Tuesday
+
+Alex Easley -
+* Studied for the QC and learned about JavaScript
+* Do QC and hopefully start on p1
+* No roadblocks
+
+Jonathan Gomez-
+* Learned JavaScript and made a few more flashcards for the QC
+* Want to go over p1 description and make the user stories
+* No roadblocks
+
+James Scarnati-
+* Learned some JavaScript and studied for the QC
+* Do QC and maybe get tables for p1 started
+* No roadblocks
+
+Chongo Mumba-
+* Studied for the QC
+* Started on p1
+* No roadblocks
+
+Yungdrung Gurung-
+* Studied for the QC and some JavaScript
+* Start p1
+* No roadblocks
+
+Jorge Tinajero-
+* Studied QC and learned some JavaScript
+* Doing QC and get started on p1
+* No roadblocks
+
+Jason Melick-
+* Learned about JavaScript, spent some time working on p1, watched videos on ajax.
+* Learning more about JavaScript and learning how to manipulate Jsons
+* No roadblocks besides knowing how to send data back to the client.
