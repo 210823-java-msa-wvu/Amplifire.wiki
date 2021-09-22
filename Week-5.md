@@ -6,7 +6,7 @@ Jason Melick-
 * RoadBlocks for the project, dont know how to catch the json using java and update the website.
 
 Alex Easley- 
-* Last weekend studied for one on one and for the quiz, looked over for the requirements for project 1. 
+* Last weekend for the quiz, looked over for the requirements for project 1. 
 * Today will keep studying for QC and might start project one. 
 * Roadblock free.
 
