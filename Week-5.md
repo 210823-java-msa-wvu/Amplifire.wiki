@@ -76,3 +76,40 @@ Jason Melick-
 * Learned about JavaScript, spent some time working on p1, watched videos on ajax.
 * Learning more about JavaScript and learning how to manipulate Jsons
 * No roadblocks besides knowing how to send data back to the client.
+
+#Wednesday
+
+Jason Melick-
+* Learned javascript and ajax, how to keep variables scoped. Did the QC, studied a bit after worked and worked on p1.
+* Go over the curriculum and what will be taught in the class. Work on p1.
+* Not knowing enough to make a lot of progress in the project at the moment
+
+Alex Easly -
+* Took the QC, worked with json and ajax.
+* Make the tables in DBeaver for p1.
+* No roadblocks.
+
+Jonathan Alvarado -
+* Learned how to work more on javascript and took the first QC. Reread the p1 description and took notes. Made repo for p1 on github.
+* Make the preliminary tables in DBeaver and put up user stories for p1. Put in some study time.
+* Chrome wont open normally.
+
+Chongo Mumba -
+* Went through notes and worked on p1.
+* Do p1 and work on tables as well as do the repo. Study for 30 minutes to an hour.
+* No roadblocks.
+
+Yungdrung Gurung -
+* Learned about ajax and javascript. Go over QC questions and went over documentations about the requirements.
+* Start on p1 by making tables in the db and making some notes.
+* No roadblocks.
+
+James Scarnati -
+* Did the QC and learned a bit about javascript.
+* Go over what Dan will cover and work on setting up p1.
+* No roadblocks so far.
+
+Jorge Tinajero -
+* Did the QC and went over some of the notes. Also learned quiet on ajax and some of javascript.
+* Start working on p1 tables in the db and do the user stories, and create the repo in github.
+* No roadblocks.
