@@ -77,7 +77,7 @@ Jason Melick-
 * Learning more about JavaScript and learning how to manipulate Jsons
 * No roadblocks besides knowing how to send data back to the client.
 
-#Wednesday
+# Wednesday
 
 Jason Melick-
 * Learned javascript and ajax, how to keep variables scoped. Did the QC, studied a bit after worked and worked on p1.
