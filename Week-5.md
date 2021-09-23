@@ -113,3 +113,39 @@ Jorge Tinajero -
 * Did the QC and went over some of the notes. Also learned quiet on ajax and some of javascript.
 * Start working on p1 tables in the db and do the user stories, and create the repo in github.
 * No roadblocks.
+
+# Thursday
+James Scarnati -
+* Learned about controllers.
+* Go along with the lesson.
+* No roadblocks.
+
+Chongo Mumba -
+* Worked on the p1 for a bit and learned about controllers.
+* Go over lesson today and work on p1.
+* No roadblocks.
+
+Alex Easly -
+* Learned about controllers and started with the tables on db for p1.
+* Learn about the lesson and finish the tables for p1 to get the models started.
+* Trying to figure out how to  best organize the tables in db.
+
+Jason Melick -
+* Learned about controller design patters, session api and cookies, spend afternoon how to get objects back out of cookies, studying the curriculum.
+* Work on p1.
+* Not enough time and feeling like he doesnt have enough knowledge of when to use what about cookies.
+
+Jonathan Gomez -
+* Learned about controllers, wrote user stories for p1, started making the data tables.
+* Start on the java programing for p1, making the repos and models folders, as well as connection util.
+* Learning how to user controllers
+
+Yungdrung Gurung -
+* Went through the library app to understand control flow and made the tables for p1.
+* Will work on p1 and go through the lesson of today.
+* Library app is not working, there's a driver not working.
+
+Jorge Tinajero - 
+* Tried to learn about controllers and started working on my user stories for p1.
+* Get started on making tables for p1 as well as models and repos in java.
+* Trying the pace lessons.
