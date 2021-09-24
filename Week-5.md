@@ -149,3 +149,40 @@ Jorge Tinajero -
 * Tried to learn about controllers and started working on my user stories for p1.
 * Get started on making tables for p1 as well as models and repos in java.
 * Trying the pace lessons.
+
+# Friday
+
+Jason Melick -
+* Went over lecture and over example in the demos.
+* Migrate project back to servlets.
+* Minor issues with lack of knowledge with all the new things we have been learning
+
+James Scarnati -
+* Learning how to do ec2 and work on p1
+* Work on project one even more, do some debugging
+* No roadblocks
+
+Alex Easley -
+* Set ec2, and set up tables for p1
+* Set up models, repos for p1 and go over the lecture today
+* No roadblocks
+
+Chongo Mumba -
+* Set up ec2 worked on repo for p1
+* Go over lecture today and work on p1
+* No roadblocks at the moment
+
+Yungdrung Gurung -
+* Made tables for p1 and worked on java side making the models
+* Work some more on p1
+* No roadblocks
+
+Jonathan Alvarado -
+* Set up tables for p1
+* Work on setting  up the models and repos for p1, and put in some study time
+* No roadblocks
+
+Jorge Tinajero -
+* I worked most of the afternoon on setting up tables in dbeaver
+* Work on models and repos for p1
+* Just deciding how to set up the tables effectively
