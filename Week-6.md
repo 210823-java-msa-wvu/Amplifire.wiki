@@ -1,0 +1,29 @@
+Tuesday 
+- Jason: 
+*  Yesterday: took the qc quiz and one on one with Dan. Went through Library Servlet and did some research about servlet methods. 
+*  Today going to absorb what dan covers and work on P1 and study. 
+*  No Roadblocks.
+- Chongo: 
+*  Yesterday: went through JS to prepare for the one on one and worked on P1. 
+*  Today: work on What dan has for us and install Docker. 
+*  Roadblocks DBeaver times out after updating.
+- Jorge: 
+*  Yesterday: Did the quiz QC and worked on P1. 
+*  Today: learn about docker, have one on one with Dan, study, and work on P1. 
+*  Roadblocks: cant seem to get the login function working correctly.
+- Alex: 
+*  Yesterday: one on one and QC set up login functionality for P1. 
+*  Today: work more on P1 and retry the QC. 
+*  Roadblocks: timeframe in regards to coding.
+- Yungdrung: 
+*  Yesterday: Took the QC and attempted to analyze it, worked on P1 with cookies and sessions. 
+*  Today: continue working on P1 and study what we have learned. 
+*  Roadblocks: Unable to open HTML page on sublets.
+- Jonathan:  
+*  Yesterday: Took QC and quiz and worked on P1 models and repos. 
+*  Today: One on one with dan and working on P1.
+*  Roadblocks: Keeps returning Null pointer exception when pulling from DB.
+- James 
+*  Yesterday: Took the QC and quiz and worked P1
+*  Today: Work on P1 more and do one on one with dan
+*  Roadblocks: cant get session attributes to work on sessions. 
