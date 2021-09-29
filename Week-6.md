@@ -27,3 +27,32 @@ Tuesday
 *  Yesterday: Took the QC and quiz and worked P1
 *  Today: Work on P1 more and do one on one with dan
 *  Roadblocks: cant get session attributes to work on sessions. 
+Wednesday
+- Jason: 
+*  Yesterday: Worked on P1 and learned about hibernate
+*  Today going to absorb what dan covers and work on P1 and study. 
+*  No Roadblocks.
+- Chongo: 
+*  Yesterday: worked on P1 and DBeaver and learned about Hibernate. 
+*  Today: Learn more about Hibernate and work on P1. 
+*  Roadblocks: none
+- Jorge: 
+*  Yesterday: worked on P1  and learned about Hibernate and did one on one with dan. 
+*  Today: Learn more about Hibernate and work on P1. 
+*  Roadblocks: none
+- Alex: 
+*  Yesterday: worked on P1 and learned about Hibernate. 
+*  Today: Learn more about Hibernate and work on P1. 
+*  Roadblocks: none
+- Yungdrung: 
+*  Yesterday: worked on P1 and learned about Hibernate. 
+*  Today: Learn more about Hibernate and work on P1. 
+*  Roadblocks: none
+- Jonathan:  
+*  Yesterday: worked on P1  and learned about Hibernate. 
+*  Today: Learn more about Hibernate and work on P1. 
+*  Roadblocks: Time Constraints
+- James 
+*  Yesterday: worked on P1 and learned about Hibernate had one on one with Dan. 
+*  Today: Learn more about Hibernate and work on P1. 
+*  Roadblocks: none. 
