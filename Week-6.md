@@ -1,4 +1,4 @@
-Tuesday 
+## Tuesday 
 - Jason: 
 *  Yesterday: took the qc quiz and one on one with Dan. Went through Library Servlet and did some research about servlet methods. 
 *  Today going to absorb what dan covers and work on P1 and study. 
@@ -27,7 +27,7 @@ Tuesday
 *  Yesterday: Took the QC and quiz and worked P1
 *  Today: Work on P1 more and do one on one with dan
 *  Roadblocks: cant get session attributes to work on sessions. 
-Wednesday
+## Wednesday
 - Jason: 
 *  Yesterday: Worked on P1 and learned about hibernate
 *  Today going to absorb what dan covers and work on P1 and study. 
