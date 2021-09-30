@@ -56,3 +56,32 @@
 *  Yesterday: worked on P1 and learned about Hibernate had one on one with Dan. 
 *  Today: Learn more about Hibernate and work on P1. 
 *  Roadblocks: none. 
+## Thursday 
+- Jason: 
+*  Yesterday: Worked on P1 and learned more about Hibernate
+*  Today: Work on P1 and learning about what Dan Covers
+*  Roadblocks: none
+- Chongo: 
+*  Yesterday: Went over what we did yesterday and work on P1
+*  Today: Work on P1 and what we cover today with Dan
+*  Roadblocks: none
+- Jorge: 
+*  Yesterday: Worked on P1 html
+*  Today: work more on P1 servlets
+*  Roadblocks: Styling website
+- Alex: 
+*  Yesterday: Worked on P1 servlets 
+*  Today: Work more on P1 html
+*  Roadblocks: none
+- Yungdrung: 
+*  Yesterday: Worked on P1 and learned about Hibernate
+*  Today: Work on P1 and learn about what we go over today
+*  Roadblocks: none
+- Jonathan:  
+*  Yesterday: Learned about Hibernate and worked on P1
+*  Today: Continue with P1 (controllers)
+*  Roadblocks: none specific
+- James 
+*  Yesterday: Worked on P1 and learned more about Hibernate
+*  Today: Work on P1 and learn what Dan covers today
+*  Roadblocks: none.
