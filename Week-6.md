@@ -85,3 +85,32 @@
 *  Yesterday: Worked on P1 and learned more about Hibernate
 *  Today: Work on P1 and learn what Dan covers today
 *  Roadblocks: none.
+## Friday
+- Jason: 
+*  Yesterday: Worked on P1 
+*  Today: Work on P1 and meet with Dan and whatever comes next
+*  Roadblocks: none
+- Chongo: 
+*  Yesterday: went over Jenkins and worked on P1
+*  Today: Work on P1 and go over with Dan and whatever comes after
+*  Roadblocks: none
+- Jorge: 
+*  Yesterday: Learned about Jenkins and worked on P1
+*  Today: Work on P1 go over P1 with Dan
+*  Roadblocks: none
+- Yungdrung: 
+*  Yesterday: Went over Jenkins and worked on P1
+*  Today: Work on P1 
+*  Roadblocks: Implementing sessions
+- Jonathan:  
+*  Yesterday: Learned about Jenkins and worked on P1
+*  Today: work on P1 and go over it with Dan
+*  Roadblocks: Controller issues
+- Alex: 
+*  Yesterday: Learned about Jenkins and worked on P1  
+*  Today: work on P1 specifically Cookies
+*  Roadblocks: none 
+- James 
+*  Yesterday: Learned about Jenkins and worked on P1
+*  Today: work on P1 and go over it with Dan
+*  Roadblocks: none
