@@ -23,3 +23,4 @@
 *  Yesterday: Worked on P1 front end and studied for QC. 
 *  Today: Work more on P1 and study for QC.
 *  Roadblocks: None.
+
