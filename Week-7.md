@@ -8,7 +8,7 @@
 *  Today: QC, studying, work on P1.
 *  Roadblocks: Displaying DB info in front end.
 - Alex: 
-*  Yesterday: Studied for QC and quiz. Got table to front end in JSON format.
+*  Yesterday: Get 
 *  Today: Display JSON data in table format on the client end. QC/quiz.
 *  Roadblocks: None.
 - Yungdrung: 
@@ -23,4 +23,34 @@
 *  Yesterday: Worked on P1 front end and studied for QC. 
 *  Today: Work more on P1 and study for QC.
 *  Roadblocks: None.
+## Tuesday
+- Jason: 
+*  Yesterday: studied/reviewed curriculum. Got some sleep.
+*  Today: Covering angular and whatever else is in store, wrok on P1 and get a new headset
+*  Roadblocks: Mic issue.
+- Jorge: 
+*  Yesterday: Work on p1 to get information from db to client.
+*  Today: Work on p1 and implement more functions, and js
+*  Roadblocks: Not enough knowledge of js
+- Alex: 
+*  Yesterday: Getting data into table and QC
+*  Today: Finish getting data into table
+*  Roadblocks: None.
+- Yungdrung: 
+*  Yesterday: Work on p1 and cookies and reading cookies
+*  Today: Work on p1 functionalities
+*  Roadblocks: No roadblocks
+- Jonathan: 
+*  Yesterday: Did QC, work on p1 sending info from form into the db
+*  Today: Work on p1 to get data from db into javascript
+*  Roadblocks: None.
+- James: 
+*  Yesterday: Did QC and worked on p1 to figure out 
+*  Today: Do hackerrank activity and learn about angular and hopefully finish p1
+*  Roadblocks: None.
+- Chongo:
+*  Yesterday: Catch up on angular and worked on p1
+*  Today: Do hackerrank and work on p1 
+*  Roadblocks: No roadblocks
+
 
