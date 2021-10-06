@@ -52,5 +52,32 @@
 *  Yesterday: Catch up on angular and worked on p1
 *  Today: Do hackerrank and work on p1 
 *  Roadblocks: No roadblocks
-
+## Wednesday
+- Jason: Worked on P1. Got a new headset. Learned about Angular.
+*  Today: Covering angular and whatever else is in store. Work on P1
+*  Roadblocks: None.
+- Jorge: 
+*  Yesterday: Worked on cookies. Learned about Angular.
+*  Today: Work on p1 and whatever Dan has in store for us.
+*  Roadblocks: Still trying to use cookies on front end.
+- Alex: 
+*  Yesterday: Got table together for P1 and learned about Angular.
+*  Today: Start on approvals portion of P1 (getting from front end to back end) integrate CSS
+*  Roadblocks: None.
+- Yungdrung: 
+*  Yesterday: Learned about Angular and worked on cookies.
+*  Today: Work on p1 and learn more about Angular
+*  Roadblocks: Getting databind error when putting employee info into cookie with Object Mapper.
+- Jonathan: 
+*  Yesterday: Learned about Angular and worked on P1
+*  Today: Work on p1.
+*  Roadblocks: Doesn't know how to dynamically update HTML page or use Fetch.
+- James: 
+*  Yesterday: Worked on P1 and learned about Angular
+*  Today: Work more on P1, learn more about Angular
+*  Roadblocks: Getting difference in days between dates in Java
+- Chongo:
+*  Yesterday: Worked on Angular and P1
+*  Today: Work on whatever Dan has for us and work on p1 
+*  Roadblocks: No roadblocks
 
