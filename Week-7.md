@@ -80,4 +80,31 @@
 *  Yesterday: Worked on Angular and P1
 *  Today: Work on whatever Dan has for us and work on p1 
 *  Roadblocks: No roadblocks
-
+## Thursday
+- Jason: Worked on P1. Learned about Angular.
+*  Today: Covering angular and whatever else is in store. Work on P1
+*  Roadblocks: None.
+- Jorge: 
+*  Yesterday: Learned about Angular. Troubleshooting on P1. 
+*  Today: Work on P1 and whatever Dan has in store for us.
+*  Roadblocks: No roadblocks.
+- Alex: 
+*  Yesterday: Remade tables in HTML for P1. Learned about angular. 
+*  Today: Working on P1.
+*  Roadblocks: None.
+- Yungdrung: 
+*  Yesterday: Worked on P1 login and cookies. Learned about angular.
+*  Today: Work on P1, and whatever Dan has in store for us.
+*  Roadblocks: No roadblocks.
+- Jonathan: 
+*  Yesterday: Able to overcome roadblock on P1. 
+*  Today: Continue working on P1.
+*  Roadblocks: No roadblocks.
+- James: 
+*  Yesterday: Worked on P1 and learned about Angular.
+*  Today: Work more on P1, learn more about Angular.
+*  Roadblocks: No roadblocks.
+- Chongo:
+*  Yesterday: Worked on P1 trying to fix tables. Went through Angular lessons.
+*  Today: Work on whatever Dan has for us and work on P1.
+*  Roadblocks: No roadblocks.
