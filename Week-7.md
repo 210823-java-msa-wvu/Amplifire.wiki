@@ -108,3 +108,31 @@
 *  Yesterday: Worked on P1 trying to fix tables. Went through Angular lessons.
 *  Today: Work on whatever Dan has for us and work on P1.
 *  Roadblocks: No roadblocks.
+## Friday
+- Jason: Worked on P1. Learned about Angular.
+*  Today: Covering angular and whatever else is in store. Work on P1
+*  Roadblocks: None.
+- Jorge: 
+*  Yesterday: Debugging P1.
+*  Today: Work on P1. Study for QC.
+*  Roadblocks: Trying to get JS talking to the server/Java.
+- Alex: 
+*  Yesterday: Worked on P1. Trying to fix 500 errors. 
+*  Today: Work on P1. 
+*  Roadblocks: None.
+- Yungdrung: 
+*  Yesterday: Learned about angular and worked on P1.
+*  Today: Work on P1, and study for QC.
+*  Roadblocks: Not able to submit a form from client side.
+- Jonathan: 
+*  Yesterday: Made flaschcards for this week and worked on P1.
+*  Today: Make more flashcards, and mainly work on project.
+*  Roadblocks: No roadblocks.
+- James: 
+*  Yesterday: Learned about Angular, and finished P1.
+*  Today: Test project, and review to make sure all requirements are met.
+*  Roadblocks: No roadblocks.
+- Chongo:
+*  Yesterday: Worked on P1. Trying to get addRequest method working for Benco.
+*  Today: Work on P1. Prepare for QC. Learn new material.
+*  Roadblocks: No roadblocks.
