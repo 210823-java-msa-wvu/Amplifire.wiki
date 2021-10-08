@@ -109,8 +109,9 @@
 *  Today: Work on whatever Dan has for us and work on P1.
 *  Roadblocks: No roadblocks.
 ## Friday
-- Jason: Worked on P1. Learned about Angular.
-*  Today: Covering angular and whatever else is in store. Work on P1
+- Jason: 
+*  Yesterday: Worked on P1 and learned about Angular.
+*  Today: Finish P1 and start testing/debugging.
 *  Roadblocks: None.
 - Jorge: 
 *  Yesterday: Debugging P1.
